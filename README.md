@@ -1,16 +1,20 @@
-## Hi there 👋
+## About me 👋
+I’m a quantitative social science graduate student at Columbia University, focused on applied data science for product and business decision-making.
 
-<!--
-**YijiaLiu-595/YijiaLiu-595** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+With a background in Marketing & Supply Chain, I specialize in turning consumer and behavioral data into actionable insights — bridging analytics, product thinking, and applied AI.
 
-Here are some ideas to get you started:
+My current work centers on product analytics, consumer behavior modeling, and forecasting — using Python, R, and statistical methods to support real-world decisions in health, marketing, and emerging technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Current focus:
+  - Product & consumer analytics (segmentation, regression, behavior modeling)
+  - Time series forecasting
+  - Translating analytical findings into product opportunities
+
+🌱 Learning:
+  - Applied machine learning 
+  - Causal inference & experimentation  
+  - Metrics design for product analytics  
+
+👯 Open to collaborating on:
+  - Data-driven product ideas  
+  - Applied AI projects
