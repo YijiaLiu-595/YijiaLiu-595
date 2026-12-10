@@ -1,20 +1,40 @@
-## About me 👋
-I’m a quantitative social science graduate student at Columbia University, focused on applied data science for product and business decision-making.
+# Hi, I'm Cindy (Yijia Liu) 👋
 
-With a background in Marketing & Supply Chain, I specialize in turning consumer and behavioral data into actionable insights — bridging analytics, product thinking, and applied AI.
+**Business Analytics · Quantitative Research · Applied AI**
 
-My current work centers on product analytics, consumer behavior modeling, and forecasting — using Python, R, and statistical methods to support real-world decisions in health, marketing, and emerging technology.
+I like figuring out how things work — and how they could work better.
 
-🔭 Current focus:
-  - Product & consumer analytics (segmentation, regression, behavior modeling)
-  - Time series forecasting
-  - Translating analytical findings into product opportunities
+My background in marketing, strategy consulting, investment research, and quantitative social science has shaped my interest in how data and technology can support better business decisions.
 
-🌱 Learning:
-  - Applied machine learning 
-  - Causal inference & experimentation  
-  - Metrics design for product analytics  
+I'm currently exploring practical applications of analytics and AI while developing my technical skills through research and hands-on projects.
 
-👯 Open to collaborating on:
-  - Data-driven product ideas  
-  - Applied AI projects
+## 🔍 Areas of Interest
+
+- Business & Product Analytics
+- Consumer Behavior & Decision-Making
+- Applied AI & Emerging Technologies
+- Quantitative Research & Statistical Modeling
+
+## 🛠️ Tools & Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=flat-square&logo=tableau&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+## 📂 Projects & Research
+
+### [Quantitative Methods & Data Analysis](https://github.com/YijiaLiu-595/Liu_Yijia-projects)
+
+A collection of coursework and analytical exercises from my graduate studies at Columbia University.
+
+## 🌱 Currently Learning
+
+- Applied machine learning and AI
+- Causal inference and experimentation
+- Product metrics and analytical frameworks
+
+This space documents what I'm learning, exploring, and building along the way.
+
+Always curious and open to collaboration.
